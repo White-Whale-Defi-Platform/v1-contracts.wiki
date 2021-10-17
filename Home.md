@@ -14,8 +14,9 @@ This section contains contract addresses for the various networks the White Whal
 
 | Contract Name | Address | Description |
 | :--- | :--- | :--- |
-| StableCoin Vault | `terra169jyq8qkgfwqnfghtrdsu4stn03l30n65r9xdv` | Address of the UST Stablecoin Vault |
-| UST Vault Pool | `terra156v8s539wtz0sjpn8y8a8lfg8fhmwa7fy22aff ` | Address of the LP token created by the UST Vault |
+| StableCoin Vault | `terra1la89l08clsk3n9rtzyte6k47dacuvcq7q84k3m ` | Address of the UST Stablecoin Vault |
+| UST Vault Pool | `terra1l04jn7eedgw9el60278v9ljaf7zk8vvadlpz87 ` | Address of the LP token created by the UST Vault |
+| Profit Check | `terra1a7dawjszdyq5d29jtrp8u574pc4vge6yyaswek ` | Address of the Profit Check contract |
 | Community Fund | `terra1rlptsry577v4zamen6pduqpc0p2k9deupqz3uy ` | Address of the Community Fund contract |
 | Warchest | `terra1twgq7ye7rz75gs82e503gh6n9cm8nvs4tsq88v ` | Address of the Warchest contract |
 
