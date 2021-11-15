@@ -9,6 +9,8 @@ This section contains contract addresses for the various networks the White Whal
 | Contract Name | Address | Description |
 | :--- | :--- | :--- |
 | StableCoin Vault | `tbd` | Address of the UST Stablecoin Vault |
+| WHALE Token | `terra1php5m8a6qd68z02t3zpw4jv2pj4vgw4wz0t8mz ` | Address of the WHALE token on mainnet |
+
 
 # Bombay-12
 
