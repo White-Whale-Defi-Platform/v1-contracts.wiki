@@ -18,3 +18,4 @@ This section contains contract addresses for the various networks the White Whal
 | :--- | :--- | :--- |
 | WHALE Token | `terra183cvzy6knvva6mpvzcq86uyfxw0nd4925m0d0m ` | Address of the WHALE token on testnet |
 | WHALE-UST LP | `terra1zuspxvj76ngktnjuawmckpsmynwuvusdnq0pxd ` | Address of the WHALE-UST LP |
+| LP Staking Addr | `terra1acddhgjd7vdedlx870lsu7eavfc6jm5yg70hcg ` | Address of the WHALE LP Staking |
