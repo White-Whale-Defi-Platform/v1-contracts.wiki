@@ -8,7 +8,10 @@ This section contains contract addresses for the various networks the White Whal
 # Columbus 5
 | Contract Name | Address | Description |
 | :--- | :--- | :--- |
-| StableCoin Vault | `tbd` | Address of the UST Stablecoin Vault |
+| StableCoin Vault | `terra1j3l9e29rv8dmz35lhx8d4yk8qfct6aahdy4c77` | Address of the UST Stablecoin Vault |
+| StableCoin Vault LP token| `terra1994nxa36w0xxj46e8pd8kanxjuc4astnm2ncxm` | Address of the UST Vault LP token |  
+| Terraswap UST Arbitrage Contract | `terra1m7ewqlgkxtyq7fn8mgsx2lpuu4r02xd0qcq02l` | Address of the terraswap UST arb contract |  
+| Profit Check Contract | `terra18ykdvsgknscc02l7793jrtx5s0rd7et5shzj7g` | Address of the UST vault profit check contract | 
 | WHALE Token | `terra1php5m8a6qd68z02t3zpw4jv2pj4vgw4wz0t8mz ` | Address of the WHALE token on mainnet |
 
 
@@ -18,4 +21,8 @@ This section contains contract addresses for the various networks the White Whal
 | :--- | :--- | :--- |
 | WHALE Token | `terra183cvzy6knvva6mpvzcq86uyfxw0nd4925m0d0m ` | Address of the WHALE token on testnet |
 | WHALE-UST LP | `terra1zuspxvj76ngktnjuawmckpsmynwuvusdnq0pxd ` | Address of the WHALE-UST LP |
-| LP Staking Addr | `terra1acddhgjd7vdedlx870lsu7eavfc6jm5yg70hcg ` | Address of the WHALE LP Staking |
+| LP Staking Addr | `terra1acddhgjd7vdedlx870lsu7eavfc6jm5yg70hcg ` | Address of the WHALE LP Staking |  
+| StableCoin Vault | `` | Address of the UST Stablecoin Vault |
+| StableCoin Vault LP token| `` | Address of the UST Vault LP token |  
+| Terraswap UST Arbitrage Contract | `` | Address of the terraswap UST arb contract |  
+| Profit Check Contract | `` | Address of the UST vault profit check contract | 
