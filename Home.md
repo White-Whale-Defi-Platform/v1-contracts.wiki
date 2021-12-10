@@ -12,9 +12,14 @@ This section contains contract addresses for the various networks the White Whal
 | StableCoin Vault LP token| `terra1994nxa36w0xxj46e8pd8kanxjuc4astnm2ncxm` | Address of the UST Vault LP token |  
 | Terraswap UST Arbitrage Contract | `terra1m7ewqlgkxtyq7fn8mgsx2lpuu4r02xd0qcq02l` | Address of the terraswap UST arb contract |  
 | Profit Check Contract | `terra18ykdvsgknscc02l7793jrtx5s0rd7et5shzj7g` | Address of the UST vault profit check contract | 
+| Treasury | `terra1cnt2dls25u40wqyjgq72stuyjrwn0u5r6m5sm5 ` | Address of the White Whale treasury | 
+| Terraswap dApp | `terra1hstkss4m79c9p0m32wtspcwszzx9a07zrnrxrw ` | Address of Treasury Terraswap dApp | 
+| Multisig | `terra1vjws6sa429u48dlw8s6mycr62nalyhakxc4v7v ` | Address of the White Whale Multisig | 
 | WHALE Token | `terra1php5m8a6qd68z02t3zpw4jv2pj4vgw4wz0t8mz ` | Address of the WHALE token on mainnet |
 | WHALE-UST Pair Contract| `terra1v4kpj65uq63m4x0mqzntzm27ecpactt42nyp5c ` | Address of the WHALE-UST LP Pair |
 | WHALE-UST LP | `terra17pqpurglgfqnvkhypask28c3llnf69cstaquke ` | Address of the WHALE-UST LP Token |
+| WHALE-UST LBP | `terra1sz988qp6vma3j0xj5w7fsskqcuc8kjn0mmtcqc ` | Address of the WHALE-UST LBP Pair | 
+| WHALE-UST LBP LP | `terra152e9whmpjlgenfhjj6rm4lcffcpdfgqc0u5qx2 ` | Address of the WHALE-UST LBP LP Token | 
 
 # Bombay-12
 
