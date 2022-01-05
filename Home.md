@@ -29,7 +29,7 @@ This section contains contract addresses for the various networks the White Whal
 | WHALE Token | `terra183cvzy6knvva6mpvzcq86uyfxw0nd4925m0d0m ` | Address of the WHALE token on testnet |
 | WHALE-UST LP | `terra1zuspxvj76ngktnjuawmckpsmynwuvusdnq0pxd ` | Address of the WHALE-UST LP |
 | LP Staking Addr | `terra1acddhgjd7vdedlx870lsu7eavfc6jm5yg70hcg ` | Address of the WHALE LP Staking |  
-| StableCoin Vault | `` | Address of the UST Stablecoin Vault |
+| StableCoin Vault | `terra1w0yhdc3atmrpgxz5gq66xltu8t6ez8r9dazvvx` | Address of the UST Stablecoin Vault |
 | StableCoin Vault LP token| `` | Address of the UST Vault LP token |  
 | Terraswap UST Arbitrage Contract | `` | Address of the terraswap UST arb contract |  
 | Profit Check Contract | `` | Address of the UST vault profit check contract | 
