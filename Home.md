@@ -36,5 +36,5 @@ This section contains contract addresses for the various networks the White Whal
 | StableCoin Vault LP token| `` | Address of the UST Vault LP token |  
 | Terraswap UST Arbitrage Contract | `` | Address of the terraswap UST arb contract |  
 | Profit Check Contract | `` | Address of the UST vault profit check contract | 
-| DEX arbitrage | `terra15f82fnk6sxj0q0lejsjqyunqfzcvr4hztfwhxj ` | Address of the inter-dex arbitrage contract | 
+| DEX arbitrage | `terra1c3r6sv69sysfvt39prj85clnnwj7cl0s05ufww ` | Address of the inter-dex arbitrage contract | 
 | Governance | `terra1ytsms4c9e3nxzvucuxe385c9rcm8tfjvuzv5j7 ` | Address of the governance contract |
