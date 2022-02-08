@@ -20,7 +20,7 @@ This section contains contract addresses for the various networks the White Whal
 | WHALE-UST LP | `terra17pqpurglgfqnvkhypask28c3llnf69cstaquke ` | Address of the WHALE-UST LP Token |
 | WHALE-UST LBP | `terra1sz988qp6vma3j0xj5w7fsskqcuc8kjn0mmtcqc ` | Address of the WHALE-UST LBP Pair | 
 | WHALE-UST LBP LP | `terra152e9whmpjlgenfhjj6rm4lcffcpdfgqc0u5qx2 ` | Address of the WHALE-UST LBP LP Token | 
-| DEX arbitrage | `terra1q6nse5fqf5prj375aprml7mehmpwgp49clgsfg ` | Address of the inter-dex arbitrage contract | 
+| DEX arbitrage | `terra1c3r6sv69sysfvt39prj85clnnwj7cl0s05ufww ` | Address of the inter-dex arbitrage contract | 
 | Emissions | `terra1p6zufc8xemp5lrd6d8fz9met3lmtkee4qfgg8h ` | Address of the emissions contract | 
 | Governance | `terra15qv7cr7t2s4cfskq82mskq0d397hadflrazuj7 ` | Address of the governance contract | 
 
