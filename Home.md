@@ -9,7 +9,7 @@ This section contains contract addresses for the various networks the White Whal
 | Contract Name | Address | Description |
 | :--- | :--- | :--- |
 | StableCoin Vault | `terra1ec3r2esp9cqekqqvn0wd6nwrjslnwxm7fh8egy` | Address of the UST Stablecoin Vault |
-| StableCoin Vault LP token| `terra1w0p5zre38ecdy3ez8efd5h9fvgum5s206xknrg ` | Address of the UST Vault LP token |  
+| vUST| `terra1w0p5zre38ecdy3ez8efd5h9fvgum5s206xknrg ` | Address of the UST Vault LP token |  
 | PegArb UST Arbitrage Contract | `terra19zalqh5e79sdjacvr6auq7psdg4ru6av75aga6` | Address of the PegArb UST arb contract |  
 | Profit Check Contract | `terra18ykdvsgknscc02l7793jrtx5s0rd7et5shzj7g` | Address of the UST vault profit check contract | 
 | Treasury | `terra1cnt2dls25u40wqyjgq72stuyjrwn0u5r6m5sm5 ` | Address of the White Whale treasury | 
