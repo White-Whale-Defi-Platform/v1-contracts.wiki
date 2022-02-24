@@ -18,6 +18,8 @@ This section contains contract addresses for the various networks the White Whal
 | WHALE Token | `terra1php5m8a6qd68z02t3zpw4jv2pj4vgw4wz0t8mz ` | Address of the WHALE token on mainnet |
 | WHALE-UST Pair Contract| `terra1v4kpj65uq63m4x0mqzntzm27ecpactt42nyp5c ` | Address of the WHALE-UST LP Pair |
 | WHALE-UST LP | `terra17pqpurglgfqnvkhypask28c3llnf69cstaquke ` | Address of the WHALE-UST LP Token |
+| WHALE-vUST Pair Contract| ` terra12arl49w7t4xpq7krtv43t3dg6g8kn2xxyaav56` | Address of the WHALE-vUST LP Pair |
+| WHALE-vUST LP | ` terra1hg3tr0gx2jfaw38m80s83c7khr4wgfvzyh5uak` | Address of the WHALE-vUST LP Token |
 | WHALE-UST LBP | `terra1sz988qp6vma3j0xj5w7fsskqcuc8kjn0mmtcqc ` | Address of the WHALE-UST LBP Pair | 
 | WHALE-UST LBP LP | `terra152e9whmpjlgenfhjj6rm4lcffcpdfgqc0u5qx2 ` | Address of the WHALE-UST LBP LP Token | 
 | DEX arbitrage | `terra13fwsh3j8gug52y5x3tmguj3fwhr6c7nxm9kl06 ` | Address of the inter-dex arbitrage contract | 
