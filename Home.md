@@ -25,6 +25,9 @@ This section contains contract addresses for the various networks the White Whal
 | DEX arbitrage | `terra13fwsh3j8gug52y5x3tmguj3fwhr6c7nxm9kl06 ` | Address of the inter-dex arbitrage contract | 
 | Emissions | `terra1v28mj7jm5vgx2rau4tk2kvz6j9ajn9q02p2ad5 ` | Address of the emissions contract | 
 | Governance | `terra15qv7cr7t2s4cfskq82mskq0d397hadflrazuj7 ` | Address of the governance contract | 
+| Memory | `terra1ktjrfgxpwtsqcjvehmm909ga9qcmuffzckq9xz ` | Address of the mem contract | 
+| Buybackdapp | `terra1cq67clftervsa0j7xcftm026mepdcqz33mt5na ` | Address of the buyback dapp contract | 
+
 
 # Bombay-12
 
